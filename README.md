@@ -65,7 +65,7 @@ A license works on **one computer at a time**. Credits are virtual points and ha
 ## Privacy and Terms
 
 - **[Privacy Policy](https://github.com/AmenTN/RootFinder_Source/blob/main/PRIVACY.md)**: what the tool reads, stores, and sends
-- **[Terms of Use](https://github.com/AmenTN/RootFinder/blob/main/TERMS.txt)**: shown during installation
+- **[Terms of Use](https://github.com/AmenTN/RootFinder_Source/blob/main/TERMS.txt)**: shown during installation
 
 In short: everything the tool reads and finds stays on your computer. It connects to the internet only to check your license, to send a bug report when you press Send, and to check your connection. There are no ads and no tracking.
 
