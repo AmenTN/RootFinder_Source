@@ -125,4 +125,4 @@ We may update this policy when Root Finder changes. The **Last Updated** date at
 ## 12. Contact
 
 **Root Finder**
-Developer contact: [@1_k | amenayari226@gmail.com]
+Developer contact: [add your Root community link or username here]
