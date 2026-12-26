@@ -26,7 +26,7 @@ A desktop helper for **manually supervised username searches** in the Add Friend
 
 ## Download
 
-**[Download RootFinderSetup.exe (v0.9.5)](https://github.com/AmenTN/RootFinder/releases/latest)**
+**[Download RootFinderSetup.exe (v0.9.5)](https://github.com/AmenTN/RootFinder_Source/releases/tag/V0.9.5)**
 
 **SHA-256**
 
